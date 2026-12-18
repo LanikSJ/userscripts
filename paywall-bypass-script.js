@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Paywall Bypass
 // @namespace    http://github.com/
-// @version      2.0.6.260916
+// @version      2.0.7.261217
 // @description  Mobile and desktop-friendly paywall bypass with dropdown menu and right-click options.
 // @downloadURL  https://raw.githubusercontent.com/LanikSJ/userscripts/main/paywall-bypass-script.js
 // @updateURL    https://raw.githubusercontent.com/LanikSJ/userscripts/main/paywall-bypass-script.js
@@ -17,6 +17,8 @@
 // @match        *://ampproject.org/*
 // @match        *://*.arstechnica.com/*
 // @match        *://arstechnica.com/*
+// @match        *://*.autonews.com/*
+// @match        *://autonews.com/*
 // @match        *://*.avclub.com/*
 // @match        *://avclub.com/*
 // @match        *://*.baltimoresun.com/*
@@ -71,14 +73,14 @@
 // @match        *://ew.com/*
 // @match        *://*.financialpost.com/*
 // @match        *://financialpost.com/*
+// @match        *://*.forbes.com/*
+// @match        *://forbes.com/*
 // @match        *://*.fortune.com/*
 // @match        *://fortune.com/*
 // @match        *://*.ft.com/*
 // @match        *://ft.com/*
 // @match        *://*.genomeweb.com/*
 // @match        *://genomeweb.com/*
-// @match        *://*.glassdoor.com/*
-// @match        *://glassdoor.com/*
 // @match        *://*.hollywoodreporter.com/*
 // @match        *://hollywoodreporter.com/*
 // @match        *://*.independent.co.uk/*
