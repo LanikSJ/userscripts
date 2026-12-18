@@ -238,7 +238,7 @@ so your user script manager can check GitHub for updates automatically.
 ## 🔓 Paywall Bypass Script
 
 A comprehensive user script designed to help bypass paywalls on news websites by redirecting to archive services.
-Current version: `2.0.6.260916`.
+Current version: `2.0.7.261217`.
 
 ### ✨ Features
 
