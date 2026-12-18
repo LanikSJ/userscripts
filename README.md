@@ -36,7 +36,7 @@ and `@homepageURL` metadata so user script managers can detect and install updat
 | GitHub Enhancer      | `1.5.6.261007`  |
 | HTML5 Video Tools    | `2.2.2.260920`  |
 | Instacart Ad Remover | `72.0.0.260916` |
-| Paywall Bypass       | `2.0.6.260916`  |
+| Paywall Bypass       | `2.0.7.261217`  |
 | phpBB Forum Helper   | `1.2.5.260915`  |
 
 ## 📚 Table of Contents
